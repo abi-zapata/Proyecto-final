@@ -1,0 +1,180 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Poppins', sans-serif;
+    background-color: #111;
+    color:#f1f1f1;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #000;
+    border-bottom: 2px solid #f06292;
+}
+
+header {
+    font-size: 2.2rem;
+    color: #f06292;
+}
+
+nav {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 0.7rem;
+}
+
+nav ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: #f06292;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+main {
+    padding: 2rem;
+}
+
+h2 {
+    color: #f06292;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.producto {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+.producto img {
+    width: 100%;
+    display: block;
+}
+
+.producto p {
+    padding: 0.7rem;
+    text-align: center;
+    color: #fff;
+}
+
+#contacto {
+    margin-top: 3rem;
+    background-color: #1a1a1a;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+#contacto p {
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #333;
+}
+
+.producto img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 1.5rem 0;
+}
+
+.formulario input,
+.formulario textarea{
+    padding: 0.7rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #2b2b2b;
+    color: #fff;
+}
+
+.formulario textarea {
+    height: 120px;
+}
+
+.formulario button {
+    background-color: #f06292;
+    border: none;
+    padding: 0.8rem;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #ff89b0;
+}
+
+.whatsapp {
+    display: block;
+    text-align: center;
+    padding: 0.9rem;
+    background-color: #25D366;
+    color: #000;
+    font-weight: 700;
+    border-radius: 10px;
+    margin-top: 1rem;
+    text-decoration: none;
+}
+
+@media (max-widht:600px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-widht:601px) and (max-widht:900px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-widht:901px) {
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
